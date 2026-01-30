@@ -393,6 +393,29 @@
   <script src="./assets/js/aos/aos.js"></script>
   <!-- Custome Js -->
   <script src="./assets/js/custom.js"></script>
+  <script type="module">
+    // Import the functions you need from the SDKs you need
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.8.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.8.0/firebase-analytics.js";
+    // TODO: Add SDKs for Firebase products that you want to use
+    // https://firebase.google.com/docs/web/setup#available-libraries
+
+    // Your web app's Firebase configuration
+    // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+    const firebaseConfig = {
+      apiKey: "AIzaSyDdmiwoSjhtKxjM8R5mIVHKnNDCYbtnDgU",
+      authDomain: "suchi-patel.firebaseapp.com",
+      projectId: "suchi-patel",
+      storageBucket: "suchi-patel.firebasestorage.app",
+      messagingSenderId: "415402307343",
+      appId: "1:415402307343:web:70cefb03eec9e6aab7187a",
+      measurementId: "G-PMQEFLMRJJ"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const analytics = getAnalytics(app);
+  </script>
 </body>
 
 </html>
